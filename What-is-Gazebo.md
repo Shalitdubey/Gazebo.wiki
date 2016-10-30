@@ -9,6 +9,7 @@ Before starting with Gazebo and ROS, we should install the following packages to
 • In ROS Jade:
 $ sudo apt-get install ros-jade-gazebo-ros-pkgs ros-jade-gazeboros
 ros-jade-gazebo-msgs ros-jade-gazebo-plugins
+
 • In ROS Indigo:
 $ sudo apt-get install ros-indigo-gazebo-ros-pkgs ros-indigogazebo-
 msgs ros-indigo-gazebo-plugins ros-indigo-gazebo-roscontrol
