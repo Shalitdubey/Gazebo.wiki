@@ -18,9 +18,12 @@ The use of each package is as follows:
 
 • gazebo_ros_pkgs: This contains wrappers and tools for interfacing ROS
 with Gazebo
+
 • gazebo-msgs: This contains messages and service data structures for
 interfacing with Gazebo from ROS
+
 • gazebo-plugins: This contains Gazebo plugins for sensors, actuators,
 and so on.
+
 • gazebo-ros-control: This contains standard controllers to communicate
 between ROS and Gazebo
