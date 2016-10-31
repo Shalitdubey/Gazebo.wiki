@@ -22,3 +22,8 @@ There are several rosrun commands for starting Gazebo:
         roslaunch gazebo_ros empty_world.launch
 
 
+
+
+
+### Block Diagram
+![](https://cloud.githubusercontent.com/assets/23021684/19843098/20aea2b0-9eed-11e6-9edf-a636b8450547.png)
