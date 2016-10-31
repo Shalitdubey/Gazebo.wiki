@@ -1,19 +1,19 @@
 ROS Indigo
 
-Indigo is using the gazebo 2.x series, start by installing it:
+* Indigo is using the gazebo 2.x series, start by installing it:
 
-sudo apt-get install -y gazebo2
+  _sudo apt-get install -y gazebo2_
 
-Download the source code from the gazebo_ros_pkgs github repository:
+* Download the source code from the gazebo_ros_pkgs github repository:
 
-cd ~/catkin_ws/src
-git clone https://github.com/ros-simulation/gazebo_ros_pkgs.git -b indigo-devel
+ _ cd ~/catkin_ws/src_
+  _git clone https://github.com/ros-simulation/gazebo_ros_pkgs.git -b indigo-devel_
 
-Check for any missing dependencies using rosdep:
+* Check for any missing dependencies using rosdep:
 
-rosdep update
-rosdep check --from-paths . --ignore-src --rosdistro indigo
+  _rosdep update_
+  _rosdep check --from-paths . --ignore-src --rosdistro indigo_
 
-You can automatically install the missing dependencies using rosdep via debian install:
+* You can automatically install the missing dependencies using rosdep via debian install:
 
-rosdep install --from-paths . --ignore-src --rosdistro indigo -y
+ _ rosdep install --from-paths . --ignore-src --rosdistro indigo -y_
